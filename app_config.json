@@ -57,7 +57,7 @@
     }
   },
   "versions": {
-    "1.0.8": {
+    "1": {
       "ads_enabled": true,
       "test_mode": false,
       "banner_enabled": false,
@@ -94,87 +94,6 @@
         }
       }
     },
-    "1.0.9": {
-      "ads_enabled": true,
-      "test_mode": false,
-      "banner_enabled": true,
-      "native_enabled": true,
-      "native_video_muted": true,
-      "interstitial_enabled": true,
-      "app_open_enabled": true,
-      "app_open_background_enabled": true,
-      "rewarded_interstitial_enabled": true,
-      "rewarded_enabled": true,
-      "bottom_nav_click_threshold": 4,
-      "interstitial_cooldown_sec": 60,
-      "app_open_cooldown_sec": 45,
-      "ad_units": {
-        "app_open": {
-          "primary": "ca-app-pub-3940256099942544/9257395921",
-          "backup": "ca-app-pub-3940256099942544/9257395921"
-        },
-        "native": {
-          "primary": "ca-app-pub-3940256099942544/1044960115",
-          "backup": "ca-app-pub-3940256099942544/2247696110"
-        },
-        "banner": {
-          "primary": "ca-app-pub-3940256099942544/9214589741",
-          "backup": "ca-app-pub-3940256099942544/9214589741"
-        },
-        "interstitial": {
-          "primary": "ca-app-pub-3940256099942544/1033173712",
-          "backup": "ca-app-pub-3940256099942544/1033173712"
-        },
-        "rewarded_interstitial": {
-          "primary": "ca-app-pub-3940256099942544/5354046379",
-          "backup": "ca-app-pub-3940256099942544/5354046379"
-        },
-        "rewarded": {
-          "primary": "ca-app-pub-3940256099942544/5224354917",
-          "backup": "ca-app-pub-3940256099942544/5224354917"
-        }
-      }
-    },
-    "1.0.10": {
-      "ads_enabled": true,
-      "test_mode": false,
-      "banner_enabled": true,
-      "native_enabled": true,
-      "native_video_muted": true,
-      "interstitial_enabled": true,
-      "app_open_enabled": true,
-      "app_open_background_enabled": true,
-      "rewarded_interstitial_enabled": true,
-      "rewarded_enabled": true,
-      "bottom_nav_click_threshold": 5,
-      "interstitial_cooldown_sec": 60,
-      "app_open_cooldown_sec": 45,
-      "native_list_interval": 4,
-      "ad_units": {
-        "app_open": {
-          "primary": "ca-app-pub-3333333333333333/1100000001",
-          "backup": "ca-app-pub-3333333333333333/1100000002"
-        },
-        "native": {
-          "primary": "ca-app-pub-3333333333333333/1100000011",
-          "backup": "ca-app-pub-3333333333333333/1100000012"
-        },
-        "banner": {
-          "primary": "ca-app-pub-3333333333333333/1100000021",
-          "backup": "ca-app-pub-3333333333333333/1100000022"
-        },
-        "interstitial": {
-          "primary": "ca-app-pub-3333333333333333/1100000031",
-          "backup": "ca-app-pub-3333333333333333/1100000032"
-        },
-        "rewarded_interstitial": {
-          "primary": "ca-app-pub-3333333333333333/1100000041",
-          "backup": "ca-app-pub-3333333333333333/1100000042"
-        },
-        "rewarded": {
-          "primary": "ca-app-pub-3940256099942544/5224354917"
-        }
-      },
       "placements": {
         "home_banner": true,
         "scanner_banner": true,

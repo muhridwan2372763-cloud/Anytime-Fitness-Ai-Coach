@@ -59,7 +59,7 @@
   "versions": {
     "1": {
       "ads_enabled": true,
-      "test_mode": false,
+      "test_mode": true,
       "banner_enabled": false,
       "native_enabled": true,
       "interstitial_enabled": true,
